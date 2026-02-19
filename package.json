@@ -1,0 +1,23 @@
+{
+  "name": "pokedox-cli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+ "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/main.js",
+    "dev": "node dist/main.js",
+    "test": "vitest --run"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "vitest": "^4.0.18"
+  }
+}
